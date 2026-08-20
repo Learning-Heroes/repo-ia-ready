@@ -1,0 +1,17 @@
+---
+description: Principios IA-ready de este repo — naming, módulos, docs, convenciones.
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+# Principios IA-ready (proyección)
+
+Canónico: [.agents/guidelines/principios.md](../../.agents/guidelines/principios.md) — edita ahí primero.
+
+### Reglas críticas (detalle completo en .agents/guidelines/principios.md)
+
+DO NOT usar nombres tipo `utils.js`/`helpers.js`/`chk`/`mk` que no dicen qué hacen.
+DO NOT mezclar datos + reglas de negocio + presentación en el mismo fichero.
+DO NOT documentar lejos del código — el README/AGENTS.md de un módulo vive en su carpeta.
+DO NOT dejar una convención sin escribir en el `AGENTS.md` del proyecto.

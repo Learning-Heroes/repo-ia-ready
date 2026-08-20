@@ -1,0 +1,181 @@
+:root {
+  --bg: #f2f1fb;
+  --card: #ffffff;
+  --ink: #1f1b3d;
+  --muted: #8b87ad;
+  --accent: #6d5bf0;
+  --accent-hover: #5a48d6;
+  --danger: #f0506d;
+  --border: #e6e3f7;
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #eae7fb 0%, var(--bg) 55%);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 64px 24px;
+}
+
+main {
+  width: 100%;
+  max-width: 480px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: 0 20px 50px -20px rgba(76, 60, 190, 0.25);
+  border: 1px solid var(--border);
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  margin: 0 0 4px;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.add-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.add-form input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.add-form input:focus {
+  border-color: var(--accent);
+}
+
+.add-form button {
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.add-form button:hover {
+  background: var(--accent-hover);
+}
+
+.todo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 8px;
+  border-radius: 10px;
+  transition: background 0.15s ease;
+}
+
+.todo-item:hover {
+  background: #faf9ff;
+}
+
+.toggle {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: white;
+  padding: 0;
+  transition: all 0.15s ease;
+}
+
+.toggle:not(:disabled):hover {
+  border-color: var(--accent);
+}
+
+.toggle:disabled {
+  border-color: var(--accent);
+  background: var(--accent);
+  cursor: default;
+}
+
+.title {
+  flex: 1;
+  font-size: 15px;
+}
+
+.todo-item.done .title {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.delete {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  opacity: 0;
+  transition: all 0.15s ease;
+}
+
+.todo-item:hover .delete {
+  opacity: 1;
+}
+
+.delete:hover {
+  background: var(--danger);
+  color: white;
+}
+
+.empty {
+  margin: 24px 0 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}

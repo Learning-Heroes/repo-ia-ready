@@ -1,0 +1,19 @@
+---
+description: Lee el AGENTS.md más cercano antes de asumir estructura o convenciones.
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+# JIT indexing (proyección)
+
+Canónico: [.agents/guidelines/jit-indexing.md](../../.agents/guidelines/jit-indexing.md) — edita ahí primero.
+
+### Reglas críticas (detalle completo en .agents/guidelines/jit-indexing.md)
+
+DO NOT asumir que el `AGENTS.md` raíz tiene el detalle de un ejemplo — lee el
+`AGENTS.md` de `todo-list/api/` o `todo-list/web/`, el más
+cercano al fichero que vas a tocar.
+DO NOT inventar convenciones o decisiones de diseño — cítalas desde el
+`AGENTS.md`/`docs/decisiones.md` correspondiente.
+DO NOT anidar un `AGENTS.md` por cada carpeta interna de un mismo proyecto.
